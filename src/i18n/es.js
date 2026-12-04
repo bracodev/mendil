@@ -16,7 +16,7 @@ export default {
   roles: { admin: 'admin', listener: 'oyente', none: 'sin acceso' },
   panelCode: 'Tu código del panel web de Mendil: [b]{code}[/b]. Funciona durante 5 minutos. Si no lo pediste, ignora este mensaje.',
   shuttingDown: 'El bot se está apagando',
-  nothingPlaying: 'Nada reproducciendo ahora.',
+  nothingPlaying: 'Nada reproduciéndose ahora.',
   pickRange: 'Ingresa un número entre 1 y {max}.',
   busy: 'Estoy manejando muchas solicitudes en este momento — intenta de nuevo en un momento.',
   panelUser: 'el panel web',
@@ -81,11 +81,11 @@ export default {
   // seek / move / per-user limit
   usageSeek: 'Uso: {prefix}seek <1:30 | 90 | +30 | -10>',
   seeked: 'Salté a {time} de {length}.',
-  seekLive: 'Las transmisiones en vivo y la radio no pueden ser buscadas.',
+  seekLive: 'No se puede adelantar ni retroceder en transmisiones en vivo ni en la radio.',
   usageMove: 'Uso: {prefix}move <de> <a>, números entre 1 y {max} de {prefix}queue.',
   moveNothing: 'Solo hay una pista en la cola.',
   moved: 'Movido {title} a la posición {position}.',
-  userLimit: 'Ya tienes {max} canciones esperando en la cola. Solicita más cuando una haya reproducido.',
+  userLimit: 'Ya tienes {max} canciones esperando en la cola. Solicita más cuando una se haya reproducido.',
   userLimitSkipped: ' ({count} excluidas: máximo {max} canciones por persona)',
 
   // radio
@@ -100,7 +100,7 @@ export default {
   radioSetLater: '📻 Radio configurada: {station}. Comienza cuando la cola esté vacía.',
   radioTurnedOff: 'Radio apagada.',
   radioSkip: 'Solo la radio está reproduciendo. {prefix}radio off la apaga.',
-  radioOffWords: [],
+  radioOffWords: ['apagar', 'apagado', 'cerrar', 'desactivar'],
 
   // help
   commandsTitle: 'Comandos:',
@@ -121,7 +121,7 @@ export default {
     loop: 'Modo bucle: off / track / queue',
     vol: 'Mostrar o ajustar el volumen',
     move: 'Mover una pista en cola a otra posición',
-    seek: 'Saltar a un tiempo en la pista actual (tus propias canciones; admins: cualquieras)',
+    seek: 'Saltar a un tiempo en la pista actual (tus propias canciones; admins: cualquier)',
     radio: 'Radio para cuando la cola está vacía: mostrarla, elegir una estación, o apagarla',
     join: 'Mover el bot a tu canal',
     whoami: 'Mostrar tu ID único y grupos del servidor (para control de acceso)',
@@ -165,8 +165,12 @@ export default {
     help: ['ayuda', 'comandos'],
   },
   loopAliases: {
-    off: ['apagado', 'desactivado', 'no'],
-    one: ['una', 'pista', 'track'],
-    all: ['todas', 'cola', 'todo'],
+    apagado: 'off',
+    desactivado: 'off',
+    una: 'one',
+    pista: 'one',
+    todas: 'all',
+    cola: 'all',
+    todo: 'all',
   },
 };
