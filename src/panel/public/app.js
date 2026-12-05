@@ -249,7 +249,7 @@ const STRINGS = {
       notOnline: 'Ninguém com esse apelido está no servidor. Verifique a ortografia, ou entre primeiro.',
       notAllowed: 'Você não tem permissão para usar este bot.', codeRecentlySent: 'Um código foi enviado agora. Verifique seu chat do TeamSpeak, ou espere meio minuto.',
       unknownStation: 'Essa estação não está em RADIO_STATIONS.',
-      userLimit: 'Você já tem {max} músicas esperando. Solicite mais quando uma for reproduzida.',
+      userLimit: 'Você já tem {max} músicas esperando na fila. Solicite mais quando uma delas tocar.',
       notSeekable: 'Transmissões ao vivo e rádio não podem ser avançadas ou rebobinadas.',
       wrongCode: 'Esse código não correspondeu.', codeExpired: 'Esse código expirou. Peça um novo.',
       teamspeakOffline: 'Mendil não está conectado ao TeamSpeak agora. Use a senha do painel.',

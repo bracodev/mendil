@@ -4,7 +4,7 @@ export default {
   // announcements
   nowPlaying: '▶ Tocando: {track} ({length}) — solicitado por {user}',
   playFailed: 'Não foi possível reproduzir {title} — {reason}',
-  youtubeBlocked: 'YouTube está rejecting requests from this server (often blocks data-center IPs). A fila é mantida. Como corrigir: [url]{url}[/url] — depois {prefix}resume.',
+  youtubeBlocked: 'O YouTube está recusando pedidos deste servidor (costuma bloquear IPs de data centers). A fila é mantida. Como corrigir: [url]{url}[/url] — depois {prefix}resume.',
   playbackHalted: 'Reprodução parada porque as músicas continuam falhando: {reason}. A fila é mantida — use {prefix}resume para tentar novamente.',
   live: 'ao vivo',
 
@@ -66,7 +66,7 @@ export default {
   // channel self-check (posted once per channel)
   hintCodec: 'Aviso: este canal usa {codec} (qualidade {quality}), o que faz a música soar mal. Um administrador pode mudar para Opus Music, qualidade 10 (Editar Canal → Áudio).',
   hintQuality: 'Aviso: a qualidade de áudio deste canal é {quality}. Para música, um administrador pode aumentar para 10 (Editar Canal → Áudio).',
-  hintTalkPower: 'Aviso: ninguém pode me ouvir neste canal. Precisa de talk power {needed} e eu tenho {have}. Um administrator pode me dar mais talk power ou me tornar um falante.',
+  hintTalkPower: 'Aviso: ninguém pode me ouvir neste canal. Precisa de talk power {needed} e eu tenho {have}. Um administrador pode me dar mais talk power ou me tornar um falante.',
 
   // whoami
   whoami: '{name}: seu ID único é [b]{uid}[/b], grupos do servidor: {groups}, papel: {role}. O dono do bot pode colocar estes em ADMIN_UIDS / ADMIN_GROUPS ou ALLOWED_UIDS / ALLOWED_GROUPS.',
@@ -76,7 +76,7 @@ export default {
   volumeRange: 'Digite um valor entre 0 e 100.',
   joined: 'Aqui estou!',
   joinFailed: 'Não consegui entrar no seu canal: {reason}',
-  clientNotFound: 'não encontrou você',
+  clientNotFound: 'não encontrei você',
 
   // seek / move / per-user limit
   usageSeek: 'Uso: {prefix}seek <1:30 | 90 | +30 | -10>',
@@ -85,7 +85,7 @@ export default {
   usageMove: 'Uso: {prefix}move <de> <para>, números entre 1 e {max} de {prefix}queue.',
   moveNothing: 'Só há uma música na fila.',
   moved: 'Movido {title} para a posição {position}.',
-  userLimit: 'Você já tem {max} músicas esperando na fila. Solicite mais quando uma se tiver reproduzido.',
+  userLimit: 'Você já tem {max} músicas esperando na fila. Solicite mais quando uma delas tocar.',
   userLimitSkipped: ' ({count} deixadas de fora: no máximo {max} músicas por pessoa)',
 
   // radio
@@ -144,7 +144,7 @@ export default {
   commandAliases: {
     // Portuguese aliases for commands
     play: ['tocar', 'rodar', 'colocar'],
-    playnext: ['proximo', 'proxima'],
+    playnext: [],
     search: ['buscar', 'procurar'],
     pick: ['escolher', 'selecionar'],
     skip: ['pular'],
@@ -160,7 +160,7 @@ export default {
     vol: ['volume'],
     move: ['mover'],
     join: ['entrar', 'unir'],
-    whoami: ['quem sou', 'meuid'],
+    whoami: ['quemsou', 'meuid'],
     help: ['ajuda', 'comandos'],
   },
   loopAliases: {
