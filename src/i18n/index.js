@@ -4,8 +4,9 @@ import de from './de.js';
 import es from './es.js';
 import pt from './pt.js';
 import fr from './fr.js';
+import pl from './pl.js';
 
-export const LANGUAGES = { en, tr, de, es, pt, fr };
+export const LANGUAGES = { en, tr, de, es, pt, fr, pl };
 
 function format(template, vars) {
   return template.replace(/\{(\w+)\}/g, (match, key) => (key in vars ? String(vars[key]) : match));
